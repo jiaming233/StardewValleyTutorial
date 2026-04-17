@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67fe86fc581e95b4a9d647c83917ae6e, type: 3}
+  m_Name: Seed_Tomato
+  m_EditorClassIdentifier: 
+  type: 2
+  sprite: {fileID: 6925387060480257671, guid: 16bcc69e9eb90e34fb40a5c86a16954b, type: 3}
+  prefab: {fileID: 4628105194138669162, guid: 1a4e80badad7e6d44b193745f65c07c1, type: 3}
+  maxCount: 99
